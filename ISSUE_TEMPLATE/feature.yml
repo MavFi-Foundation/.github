@@ -1,0 +1,54 @@
+name: Feature or User Story
+description: Suggest a new capability or user value
+labels: ["type: feature"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for suggesting a feature. Help us understand the need and expected outcomes.
+        
+        See [Discussions, support, and issues](https://github.com/MavFi-Foundation/mff-docs-public/blob/main/process/discussions-and-issues.md) for guidance on starting a discussion before submitting a feature request.
+
+  - type: textarea
+    id: user-need
+    attributes:
+      label: Who has the need, what outcome do they want, and why?
+      description: Describe the user or persona, their goal, and the motivation behind the request
+      placeholder: |
+        Who: ...
+        What they want: ...
+        Why: ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: success-criteria
+    attributes:
+      label: Observable outcomes that would indicate success
+      description: What would success look like? What can be measured or observed?
+      placeholder: |
+        - Users can...
+        - The system will...
+        - We can observe...
+    validations:
+      required: true
+
+  - type: textarea
+    id: context-constraints
+    attributes:
+      label: Context, constraints, and related work
+      description: Background, limitations, dependencies, or related issues or pull requests
+      placeholder: |
+        Context: ...
+        Constraints: ...
+        Related work: ...
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: I have searched for existing issues to avoid duplicates
+        - label: This request does not contain secrets or sensitive personal information

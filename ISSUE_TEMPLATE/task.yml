@@ -1,0 +1,65 @@
+name: Task or Technical Work
+description: Track a discrete piece of work, improvement, or maintenance
+labels: ["type: task"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this for discrete work items, technical improvements, refactoring, maintenance, or enablers.
+        
+        See [Work-item types](https://github.com/MavFi-Foundation/mff-docs-public/blob/main/process/work-item-types.md) for guidance on Task, Technical Work, and Maintenance.
+
+  - type: dropdown
+    id: work-type
+    attributes:
+      label: Type of work
+      description: Select the category that best describes this work
+      options:
+        - Task
+        - Technical Work or Improvement
+        - Maintenance or Routine Upkeep
+      validations:
+        required: true
+
+  - type: textarea
+    id: what-and-why
+    attributes:
+      label: What should be done and why?
+      description: Description of the work and its purpose or motivation
+      placeholder: |
+        What: ...
+        Why: ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: context-dependencies
+    attributes:
+      label: Context, dependencies, and constraints
+      description: Background, related work, blockers, or other important context
+      placeholder: |
+        Context: ...
+        Dependencies: ...
+        Constraints: ...
+    validations:
+      required: false
+
+  - type: textarea
+    id: verification
+    attributes:
+      label: How will the result be verified?
+      description: Tests, checks, or acceptance criteria for completion
+      placeholder: |
+        - Automated tests...
+        - Manual verification...
+        - Review criteria...
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: I have searched for existing issues to avoid duplicates
+        - label: This issue does not contain secrets or sensitive personal information

@@ -1,0 +1,63 @@
+name: Research Task
+description: Plan a bounded investigation to reduce uncertainty
+labels: ["type: research"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this to track a research task or investigation with a clear scope and expected outcome.
+        
+        See [Work-item types](https://github.com/MavFi-Foundation/mff-docs-public/blob/main/process/work-item-types.md) for more about research tasks.
+
+  - type: textarea
+    id: research-question
+    attributes:
+      label: What question or uncertainty should this research address?
+      description: The core question or problem you are investigating
+      placeholder: |
+        Research question: ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope-and-effort
+    attributes:
+      label: Intended time or effort limit
+      description: Rough estimate of effort or a time limit for the investigation
+      placeholder: |
+        Effort estimate: ...
+        Time limit: ...
+        Scope boundaries: ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: findings-recording
+    attributes:
+      label: Where should findings, alternatives, and next steps be recorded?
+      description: Where will results be documented? (This issue, a pull request, documentation, etc.)
+      placeholder: |
+        Findings will be recorded in: ...
+        Alternatives will be documented in: ...
+        Next steps will be: ...
+    validations:
+      required: false
+
+  - type: textarea
+    id: related-context
+    attributes:
+      label: Related work and context
+      description: Related issues, discussions, or background information
+      placeholder: |
+        Related to: ...
+        Background: ...
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: I have searched for existing issues to avoid duplicates
+        - label: This issue does not contain secrets or sensitive personal information
