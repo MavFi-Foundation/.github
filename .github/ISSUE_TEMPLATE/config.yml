@@ -3,7 +3,4 @@ blank_issues_enabled: true
 contact_links:
   - name: Security vulnerability
     url: https://github.com/MavFi-Foundation/.github/security/policy
-    about: Please report security vulnerabilities privately using our security policy
-  - name: Discussions and Ideas
-    url: https://github.com/MavFi-Foundation/.github/discussions
-    about: Start a discussion to explore ideas, ask questions, or collaborate
+    about: See the security policy for instructions on reporting a vulnerability in the affected repository.
