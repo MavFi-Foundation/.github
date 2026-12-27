@@ -1,0 +1,64 @@
+name: Bug
+description: Report behavior that differs from an expected or specified outcome
+labels: ["type: bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting a bug. The more specific details you can provide, the easier it is to investigate and fix.
+        
+        See [Discussions, support, and issues](https://github.com/MavFi-Foundation/mff-docs-public/blob/main/process/discussions-and-issues.md) for guidance on when to report a bug versus ask a support question.
+
+  - type: textarea
+    id: expected-vs-actual
+    attributes:
+      label: Expected and actual behavior
+      description: Describe what should happen and what actually happened instead
+      placeholder: |
+        Expected: ...
+        Actual: ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce or what is known so far
+      description: Steps to reproduce, or describe what you know about the issue
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Version, environment, and impact
+      description: Relevant version, component, environment, and impact information
+      placeholder: |
+        - Version or branch: ...
+        - Component or area: ...
+        - Environment: ...
+        - Impact: ...
+        - Affected users or systems: ...
+    validations:
+      required: false
+
+  - type: textarea
+    id: related-discussion
+    attributes:
+      label: Related discussion or issue
+      description: Links to related discussions, issues, or pull requests
+      placeholder: "If this is related to another issue or discussion, link it here"
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: I have searched for existing issues to avoid duplicates
+        - label: This report does not contain secrets, passwords, or sensitive personal information

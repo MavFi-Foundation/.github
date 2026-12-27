@@ -7,6 +7,16 @@ are established.
 Organization-wide development and contribution guidance is being developed
 in [mff-docs-public](https://github.com/MavFi-Foundation/mff-docs-public).
 
+## Issue types
+
+[Issue types reference](ISSUE_TYPES.md) provides an overview and links to
+authoritative documentation on the work-item types used across the organization.
+
+## Labels
+
+[Labels reference](LABELS.md) documents the starting set of labels recommended
+for all repositories and guidance on effective labeling practices.
+
 ## Copilot instructions
 
 [Copilot instructions](.github/copilot-instructions.md) are the source for
