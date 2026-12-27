@@ -18,8 +18,8 @@ body:
         - Task
         - Technical Work or Improvement
         - Maintenance or Routine Upkeep
-      validations:
-        required: true
+    validations:
+      required: true
 
   - type: textarea
     id: what-and-why
